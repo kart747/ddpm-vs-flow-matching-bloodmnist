@@ -1,0 +1,15 @@
+{
+  "dataset": "bloodmnist",
+  "img_size": 28,
+  "batch_size": 128,
+  "lr": 0.0002,
+  "epochs": 40,
+  "T_ddpm": 1000,
+  "cfg_drop": 0.1,
+  "cfg_scale": 2.0,
+  "ema_decay": 0.995,
+  "seed": 42,
+  "sec_per_epoch": 11.741420435905455,
+  "ddpm_train_min": 7.54869030714035,
+  "flow_train_min": 13.293363066514333
+}
