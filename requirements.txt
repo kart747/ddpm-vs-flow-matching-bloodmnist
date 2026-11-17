@@ -1,0 +1,9 @@
+torch
+torchvision
+medmnist
+scikit-image
+matplotlib
+pandas
+jupyter
+nbconvert
+gradio
