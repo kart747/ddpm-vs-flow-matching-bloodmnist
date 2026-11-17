@@ -1,0 +1,5 @@
+mask,model,psnr_hole_db,ssim_full
+center,DDPM,15.718789100646973,0.78581756
+center,Flow Matching,16.03323745727539,0.78713715
+random_boxes,DDPM,17.45403480529785,0.8703875
+random_boxes,Flow Matching,18.07622528076172,0.8782311
