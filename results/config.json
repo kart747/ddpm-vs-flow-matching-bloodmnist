@@ -9,7 +9,7 @@
   "cfg_scale": 2.0,
   "ema_decay": 0.995,
   "seed": 42,
-  "sec_per_epoch": 11.741420435905455,
-  "ddpm_train_min": 7.54869030714035,
-  "flow_train_min": 13.293363066514333
+  "sec_per_epoch": 9.81430697441101,
+  "ddpm_train_min": 7.820603716373443,
+  "flow_train_min": 4.895792273680369
 }
